@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A 24-week Applied AI Engineer learning roadmap covering ML, transformers, LLMs, RAG, agents, evaluation and production deployment.">
+<title>Applied AI Engineer — 24-Week Roadmap</title>
+<style>
+:root{--bg:#f5f7fb;--panel:#fff;--ink:#172033;--muted:#667085;--line:#e5e9f1;--blue:#2563eb;--blue2:#dbeafe;--green:#15803d;--shadow:0 10px 30px rgba(20,35,70,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1100px;margin:auto;padding:28px 22px 80px}
+.hero{background:linear-gradient(135deg,#10234f,#1d4ed8 70%,#3984f6);color:#fff;padding:46px;border-radius:24px;box-shadow:var(--shadow)}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:800;opacity:.8}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:12px 0}.hero p{max-width:760px;color:#e6efff;font-size:1.08rem}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.chip{border:1px solid #ffffff55;background:#ffffff18;padding:6px 12px;border-radius:99px;font-size:.85rem}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:26px;margin-top:28px}.nav{position:sticky;top:18px;align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}.nav strong{display:block;margin-bottom:8px}.nav a{display:block;padding:6px 8px;border-radius:8px;color:#344054;font-size:.9rem}.nav a:hover{background:#eff6ff;text-decoration:none}
+main{min-width:0}.panel,.phase,.project,.week{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:20px;box-shadow:var(--shadow)}h2{font-size:1.55rem;margin:0 0 12px}h3{font-size:1.12rem;margin:0 0 8px}h4{margin:18px 0 6px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stat{background:#f8faff;border:1px solid var(--line);padding:16px;border-radius:14px}.stat b{display:block;font-size:1.25rem}.phase-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:16px}.tag{white-space:nowrap;border-radius:99px;background:var(--blue2);color:#1d4ed8;padding:5px 10px;font-size:.78rem;font-weight:800}.week{box-shadow:none;background:#fbfcff;padding:18px;margin:12px 0}.week ul{margin:8px 0 12px;padding-left:22px}.resources{padding-left:20px}.milestone{border-left:4px solid var(--green);padding:10px 14px;background:#f0fdf4;border-radius:0 10px 10px 0;margin-top:16px}.callout{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:16px}.checklist label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #eef1f6}.checklist input{margin-top:6px;accent-color:var(--blue);width:17px;height:17px;flex:0 0 auto}.checklist input:checked+span{text-decoration:line-through;color:#98a2b3}.progressbar{height:10px;background:#e9eef7;border-radius:99px;overflow:hidden}.progressbar div{height:100%;width:0;background:var(--blue);transition:width .2s}.progressrow{display:flex;justify-content:space-between;gap:10px;margin:12px 0 8px;font-size:.9rem}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 13px;border-radius:10px;cursor:pointer;font:inherit}.btn:hover{background:#f8fafc}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:450px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:.85rem}.footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:34px}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.nav{position:static}.nav div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:30px 24px}.grid{grid-template-columns:1fr}}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero{background:#fff;color:#111;box-shadow:none;border:1px solid #ddd}.hero p{color:#333}.nav,.actions,.btn{display:none}.layout{display:block}.panel,.phase,.project,.week{box-shadow:none;break-inside:avoid}.phase{break-before:page}a{color:#111;text-decoration:underline}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">Personal learning plan · Python-first</div>
+  <h1>Applied AI Engineer<br>24-Week Roadmap</h1>
+  <p>Go from integrating AI APIs to designing, building, evaluating, deploying and optimizing production-grade AI systems. Learn the foundations, then build real applications with RAG, agents and production infrastructure.</p>
+  <div class="chips"><span class="chip">24 weeks · 6 months</span><span class="chip">15–18 hours/week</span><span class="chip">~384 learning hours</span><span class="chip">ML → LLMs → RAG → Agents</span></div>
+</header>
+
+<div class="layout">
+<aside class="nav">
+  <strong>On this page</strong>
+  <div>
+    <a href="#outcomes">Learning outcomes</a><a href="#schedule">Weekly schedule</a>
+    <a href="#phase1">Phase 1 · Foundations</a><a href="#phase2">Phase 2 · LLM internals</a>
+    <a href="#phase3">Phase 3 · LLM apps</a><a href="#phase4">Phase 4 · Production RAG</a>
+    <a href="#phase5">Phase 5 · Agents</a><a href="#phase6">Phase 6 · Production</a>
+    <a href="#projects">Portfolio projects</a><a href="#stack">Technology stack</a>
+    <a href="#tracker">Progress tracker</a><a href="#career">12-month career plan</a>
+    <a href="#start">First assignment</a>
+  </div>
+</aside>
+
+<main>
+<section class="panel" id="outcomes">
+<h2>1. What you'll be able to do</h2>
+<p>By the end of this curriculum, aim to be able to:</p>
+<ol>
+<li>Explain tokenization, embeddings, attention and transformer architectures.</li>
+<li>Build LLM applications using multiple model providers.</li>
+<li>Design RAG pipelines with hybrid retrieval, reranking and citations.</li>
+<li>Build agents that use tools, interact with databases and execute multi-step workflows.</li>
+<li>Evaluate AI systems systematically instead of relying on subjective testing.</li>
+<li>Deploy and monitor AI applications in production.</li>
+<li>Understand fine-tuning, open-source models and inference optimization.</li>
+<li>Design reliable AI architectures and explain engineering trade-offs.</li>
+</ol>
+<div class="callout"><b>Learning principle:</b> Spend roughly 40% of your time learning concepts and 60% implementing them. Use your existing Python, FastAPI, TypeScript, Node.js, Redis and PostgreSQL experience; don't spend weeks relearning backend development.</div>
+</section>
+
+<section class="panel" id="schedule">
+<h2>2. Weekly study schedule</h2>
+<div class="grid">
+<div class="stat"><b>4 hours</b><span class="muted">Theory and courses</span></div>
+<div class="stat"><b>2 hours</b><span class="muted">Mathematics and ML exercises</span></div>
+<div class="stat"><b>4 hours</b><span class="muted">Implementation and experiments</span></div>
+<div class="stat"><b>5 hours</b><span class="muted">Project development</span></div>
+</div>
+<p><b>Plus:</b> 1 hour of documentation and revision. Total: approximately 16 hours per week.</p>
+<p class="muted">Suggested routine: Monday (theory + math), Tuesday (implementation), Wednesday (theory + coding), Thursday (implementation), Friday and Saturday (project work), Sunday (revision, testing and documentation). Shift days around your internship schedule.</p>
+</section>
+
+<section class="phase" id="phase1">
+<div class="phase-head"><div><div class="eyebrow">Weeks 1–4 · ~64 hours</div><h2>Phase 1 — Mathematics, ML and neural network foundations</h2><p class="muted">Understand the mathematics and basic machine learning concepts behind modern AI. You need practical mathematical intuition, not a mathematics degree.</p></div><span class="tag">Foundation</span></div>
+<div class="week"><h3>Week 1 — Linear algebra</h3><b>Learn</b><ul><li>Scalars, vectors and matrices.</li><li>Vector addition and multiplication; dot products.</li><li>Matrix multiplication, vector magnitude and normalization.</li><li>Cosine similarity.</li></ul><b>Exercises</b><ol><li>Implement vector addition and subtraction without NumPy.</li><li>Implement dot product and cosine similarity.</li><li>Generate 10 random vectors and calculate similarity.</li><li>Repeat the operations using NumPy.</li></ol><b>Mini-project:</b> Document similarity engine: start with TF-IDF, then compare with vector similarity.<ul class="resources"><li><a href="https://www.3blue1brown.com/topics/linear-algebra">3Blue1Brown — Essence of Linear Algebra</a></li><li><a href="https://numpy.org/learn/">NumPy learning resources</a></li></ul></div>
+<div class="week"><h3>Week 2 — Probability, statistics and calculus</h3><b>Learn</b><ul><li>Mean, median, variance and probability distributions.</li><li>Conditional probability and Bayes' theorem.</li><li>Derivatives, gradients and partial derivatives.</li><li>Gradient descent intuition.</li></ul><b>Exercises:</b> Calculate descriptive statistics; simulate dice and coin probabilities; implement gradient descent; plot a loss function and observe minimization.<br><b>Mini-project:</b> Linear regression using gradient descent.<ul class="resources"><li><a href="https://www.khanacademy.org/math/statistics-probability">Khan Academy — Statistics and Probability</a></li><li><a href="https://www.3blue1brown.com/topics/calculus">3Blue1Brown — Calculus</a></li></ul></div>
+<div class="week"><h3>Week 3 — Machine learning fundamentals</h3><b>Learn</b><ul><li>Supervised vs unsupervised learning; regression vs classification.</li><li>Training, validation and test datasets; features and labels.</li><li>Loss functions, overfitting, underfitting and regularization.</li><li>Precision, recall, F1 and confusion matrices.</li></ul><b>Exercises:</b> Train linear and logistic regression; compare train/test performance; experiment with overfitting; evaluate an imbalanced dataset.<br><b>Mini-project:</b> Spam classification using Python, NumPy, Pandas and scikit-learn.<ul class="resources"><li><a href="https://developers.google.com/machine-learning/crash-course">Google Machine Learning Crash Course</a></li><li><a href="https://scikit-learn.org/stable/getting_started.html">scikit-learn getting started</a></li></ul></div>
+<div class="week"><h3>Week 4 — Neural networks and PyTorch</h3><b>Learn</b><ul><li>Perceptrons, layers and activation functions (ReLU, sigmoid, softmax).</li><li>Forward propagation and backpropagation intuition.</li><li>Loss functions; SGD and Adam optimizers.</li><li>Tensors and automatic differentiation.</li></ul><b>Exercises:</b> Implement a neuron; build a tiny NumPy neural network; recreate it in PyTorch; train a small classifier; experiment with learning rates.<ul class="resources"><li><a href="https://pytorch.org/tutorials/">Official PyTorch tutorials</a></li><li><a href="https://www.3blue1brown.com/topics/neural-networks">3Blue1Brown — Neural Networks</a></li></ul></div>
+<div class="milestone"><b>Phase 1 milestone:</b> Explain how a model learns, what a loss function measures, why gradients matter and how overfitting occurs. Deliverable: three small ML implementations and one neural-network notebook.</div>
+</section>
+
+<section class="phase" id="phase2">
+<div class="phase-head"><div><div class="eyebrow">Weeks 5–8 · ~64 hours</div><h2>Phase 2 — Transformers and LLM internals</h2><p class="muted">Understand how modern LLMs work instead of treating them as black-box APIs.</p></div><span class="tag">LLM internals</span></div>
+<div class="week"><h3>Week 5 — Understanding language models</h3><b>Learn</b><ul><li>Language models and next-token prediction.</li><li>Tokenization, vocabulary, token IDs and Byte Pair Encoding (BPE).</li><li>Context windows, parameters and model sizes.</li><li>Pretraining, inference, temperature, top-k and top-p sampling.</li></ul><b>Exercises:</b> Explore tokenization; compare token counts; observe context limits; experiment with sampling; estimate model weight memory.<ul class="resources"><li><a href="https://huggingface.co/learn/llm-course/chapter1/1">Hugging Face LLM Course</a></li><li><a href="https://www.youtube.com/watch?v=zjkBMFhNj_g">Andrej Karpathy — Intro to Large Language Models</a></li></ul></div>
+<div class="week"><h3>Week 6 — Attention mechanism</h3><b>Learn</b><ul><li>Query, Key and Value.</li><li>Self-attention and scaled dot-product attention.</li><li>Multi-head attention, positional encoding and causal masking.</li><li>Encoder vs decoder architectures.</li></ul><p><code>Attention(Q,K,V) = softmax((QKᵀ / √dₖ))V</code></p><b>Exercises:</b> Implement scaled dot-product attention in NumPy; implement self-attention in PyTorch; experiment with causal masking; visualize attention weights. Understand what Q/K/V represent, why scaling is used, and how softmax weights values.<ul class="resources"><li><a href="https://www.3blue1brown.com/lessons/gpt">3Blue1Brown — Transformers / GPT</a></li><li><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need — original paper</a></li></ul></div>
+<div class="week"><h3>Week 7 — Transformer architecture</h3><b>Learn</b><ul><li>Transformer architecture; decoder-only and encoder-only models.</li><li>Feed-forward networks, residual connections and layer normalization.</li><li>Pretraining, instruction tuning, fine-tuning.</li><li>RLHF and preference optimization (conceptually).</li></ul><b>Exercises:</b> Draw a decoder-only transformer; explain token flow; explore a pretrained Hugging Face model; compare base and instruction-tuned models.</div>
+<div class="week"><h3>Week 8 — Embeddings and LLM experimentation</h3><b>Learn:</b> Word vs contextual embeddings; sentence embeddings; embedding dimensions; cosine similarity; semantic search; Hugging Face Transformers; model inference.<br><b>Exercises:</b> Generate embeddings for 100 sentences; build semantic search; compare keyword and semantic search; test two embedding models.<br><b>Mini-project:</b> Semantic search application.<ul class="resources"><li><a href="https://huggingface.co/docs/transformers/index">Hugging Face Transformers documentation</a></li><li><a href="https://huggingface.co/sentence-transformers">Sentence Transformers</a></li></ul></div>
+<div class="milestone"><b>Phase 2 milestone:</b> Explain LLM architecture and next-token prediction, and implement basic attention. Deliverable: attention/transformer experiment and semantic search application.</div>
+</section>
+
+<section class="phase" id="phase3">
+<div class="phase-head"><div><div class="eyebrow">Weeks 9–12 · ~64 hours</div><h2>Phase 3 — LLM application engineering</h2><p class="muted">Move from AI theory to practical applications.</p></div><span class="tag">Build applications</span></div>
+<div class="week"><h3>Week 9 — LLM APIs and structured outputs</h3><b>Learn:</b> Chat/generation APIs; system, user and assistant messages; prompting and few-shot examples; structured JSON outputs; Pydantic schema validation; streaming; retries, timeouts, rate limits; token cost management.<br><b>Exercises:</b> Build summarization and structured extraction APIs; extract invoice data; implement streaming; add retries and error handling.<br><b>Stack:</b> Python, FastAPI, Pydantic and an LLM API.<ul class="resources"><li><a href="https://platform.openai.com/docs/guides/text">OpenAI — Text generation</a></li><li><a href="https://platform.openai.com/docs/guides/structured-outputs">OpenAI — Structured outputs</a></li><li><a href="https://platform.openai.com/docs/guides/tools">OpenAI — Tools and function calling</a></li></ul></div>
+<div class="week"><h3>Week 10 — Tool calling</h3><b>Learn:</b> Model-directed tool selection; tool schemas; function execution; returning tool results; error handling; permissions; multiple tool execution.<br><b>Exercise:</b> Build an assistant with calculator, weather lookup and PostgreSQL query tools. The model chooses tools based on the request. Never allow arbitrary SQL execution without validation and permissions.</div>
+<div class="week"><h3>Week 11 — Introduction to RAG</h3><b>Learn:</b> Retrieval-Augmented Generation; hallucinations; document ingestion and extraction; chunking; embeddings; vector databases; similarity search; retrieval, context construction and generation.<p><b>Basic pipeline:</b></p><pre>Documents → Extraction → Chunking → Embeddings → Vector DB
+User query → Query embedding → Vector search
+            → Retrieved chunks → LLM context → Answer</pre><b>Exercises:</b> Extract PDF text; implement fixed-size and recursive chunking; generate embeddings; store chunks in PostgreSQL with pgvector; retrieve top-five chunks; answer using retrieved context.<ul class="resources"><li><a href="https://platform.openai.com/docs/guides/embeddings">OpenAI — Embeddings</a></li><li><a href="https://github.com/pgvector/pgvector">pgvector documentation</a></li><li><a href="https://huggingface.co/learn">Hugging Face Learn</a></li></ul></div>
+<div class="week"><h3>Week 12 — Build your first RAG application</h3><b>Features:</b> PDF/DOCX upload; extraction; chunking; embeddings; storage; question answering; retrieval; source citations.<div class="tablewrap"><table><tr><th>Layer</th><th>Technology</th></tr><tr><td>Backend</td><td>Python + FastAPI</td></tr><tr><td>Database</td><td>PostgreSQL + pgvector</td></tr><tr><td>Cache</td><td>Redis</td></tr><tr><td>AI</td><td>OpenAI API or another provider</td></tr><tr><td>Frontend</td><td>Next.js + TypeScript</td></tr><tr><td>Deployment</td><td>Docker</td></tr></table></div></div>
+<div class="milestone"><b>Phase 3 milestone:</b> Build an LLM-powered application without relying on a framework to hide all underlying logic. Deliverable: working document-chat application.</div>
+</section>
+
+<section class="phase" id="phase4">
+<div class="phase-head"><div><div class="eyebrow">Weeks 13–16 · ~64 hours</div><h2>Phase 4 — Production-grade RAG engineering</h2><p class="muted">A basic RAG demo is easy; a reliable retrieval system is harder. Learn how to measure and improve it.</p></div><span class="tag">RAG depth</span></div>
+<div class="week"><h3>Week 13 — Advanced retrieval</h3><b>Learn:</b> Dense and sparse retrieval; BM25; hybrid search; Reciprocal Rank Fusion (RRF); metadata filters; query expansion; multi-query retrieval; parent-child retrieval.<br><b>Exercises:</b> Implement dense and BM25 retrieval; compare; implement hybrid search; add metadata filtering; evaluate results on a fixed dataset.</div>
+<div class="week"><h3>Week 14 — Reranking and advanced RAG</h3><b>Learn:</b> Cross-encoder reranking; bi-encoder vs cross-encoder; contextual compression; query rewriting; document summarization; hierarchical retrieval; retrieval precision and recall.<br><b>Exercises:</b> Implement reranking; compare top-five results before/after; experiment with chunk sizes and embedding models; test how irrelevant context affects answers.</div>
+<div class="week"><h3>Week 15 — RAG evaluation</h3><b>Learn:</b> Retrieval vs generation evaluation; ground-truth datasets; context precision and recall; faithfulness; answer relevance; hallucination detection; LLM-as-a-judge; human evaluation.<br><b>Exercises:</b> Create 50 questions from your documents with expected answers and relevant passages; evaluate retrieval and generated answers; compare chunking and retrieval strategies.<ul class="resources"><li><a href="https://docs.ragas.io/">Ragas documentation</a></li><li><a href="https://langfuse.com/docs">Langfuse documentation</a></li></ul></div>
+<div class="week"><h3>Week 16 — Production RAG architecture</h3><b>Learn:</b> Async ingestion; background processing; Redis queues/job management; document versioning and re-indexing; multi-tenant isolation; access control; rate limits; caching; observability; recovery.<br><b>Exercises:</b> Move ingestion to background jobs; add document ownership; prevent cross-user retrieval; implement caching, tracing, logging and integration tests.</div>
+<div class="project"><h3>Flagship project — Enterprise document intelligence platform</h3><p>Turn your document-chat app into a production-style portfolio project. This builds on the ViralLens take-home brief.</p><ul><li>Authentication and user accounts.</li><li>Multiple document formats and asynchronous ingestion.</li><li>Chunking, embeddings, hybrid retrieval and reranking.</li><li>Answers with citations and conversation history.</li><li>Document-level access permissions.</li><li>Retrieval and generation evaluation.</li><li>Monitoring and token-cost tracking.</li></ul><b>Architecture:</b><pre>Next.js Frontend
+       ↓
+    FastAPI API
+       ↓
+  RAG Engine ─ Redis / Workers
+       ↓
+  Retriever → Reranker → LLM
+       ↓
+ PostgreSQL + pgvector</pre></div>
+<div class="milestone"><b>Phase 4 milestone:</b> Measurable evaluation scores, reliable document isolation, production-style error handling and an architecture you can explain. This is your first major portfolio piece.</div>
+</section>
+
+<section class="phase" id="phase5">
+<div class="phase-head"><div><div class="eyebrow">Weeks 17–20 · ~64 hours</div><h2>Phase 5 — AI agents and orchestration</h2><p class="muted">Understand how LLMs make decisions, invoke tools and execute multi-step workflows. Learn single-agent systems before multi-agent designs.</p></div><span class="tag">Agents</span></div>
+<div class="week"><h3>Week 17 — Agent fundamentals</h3><b>Learn:</b> Agent vs workflow; execution loop; tool selection; planning and execution; observation and feedback; short/long-term memory; state; stopping conditions.<br><b>Build:</b> A simple agent loop from scratch:<pre>while not finished:
+    decision = llm(messages, tools)
+    if decision.requests_tool:
+        result = execute_tool(decision.tool)
+        messages.append(result)
+    else:
+        finished = True</pre><b>Exercises:</b> Calculator, web-search and database agents; add execution limits and tool-failure handling; record decisions. This is a conceptual loop, not a complete production implementation.</div>
+<div class="week"><h3>Week 18 — LangGraph</h3><b>Learn:</b> Graph-based execution; nodes and edges; state graphs; conditional routing; checkpointing; persistence; human-in-the-loop; interrupts and resumability.<br><b>Exercises:</b> Build a three-node graph; implement routing; persist state; require human approval before an action; recover from failed tool calls.<ul class="resources"><li><a href="https://docs.langchain.com/oss/python/langgraph/overview">LangGraph documentation</a></li><li><a href="https://academy.langchain.com/">LangChain Academy</a></li></ul></div>
+<div class="week"><h3>Week 19 — Advanced agent patterns</h3><b>Learn:</b> Router agents; planner-executor; reflection; evaluator-optimizer; research workflows; memory; tool permissions; multi-agent coordination; Model Context Protocol (MCP).<br><b>Exercises:</b> Build a research agent and planner-executor workflow; implement human approval; connect an MCP server; compare deterministic workflows with agents.<ul class="resources"><li><a href="https://www.anthropic.com/engineering/building-effective-agents">Anthropic — Building Effective Agents</a></li><li><a href="https://modelcontextprotocol.io/introduction">MCP introduction</a></li></ul></div>
+<div class="week"><h3>Week 20 — Build an AI database agent</h3><p>Let users ask: “How many projects do we have?”, “Which projects have the most test environments?”, “Show projects with failed tests”, or “Compare test activity across projects.”</p><b>Agent workflow:</b><ol><li>Understand the question.</li><li>Identify the database operation.</li><li>Generate a query.</li><li>Validate the query.</li><li>Request approval for sensitive operations.</li><li>Execute with restricted DB permissions.</li><li>Summarize the result.</li></ol><b>Required safeguards:</b> Read-only credentials, SQL validation, query timeouts, row limits, audit logs, tool-call tracing and evaluation datasets.</div>
+<div class="milestone"><b>Phase 5 milestone:</b> Implement an agent from scratch, explain its execution loop and use an orchestration framework for reliable workflows. Deliverable: database agent with safety controls and evaluations.</div>
+</section>
+
+<section class="phase" id="phase6">
+<div class="phase-head"><div><div class="eyebrow">Weeks 21–24 · ~64 hours</div><h2>Phase 6 — Deployment, optimization and LLMOps</h2><p class="muted">Learn to operate AI applications in production: reliability, cost, latency and performance.</p></div><span class="tag">Production</span></div>
+<div class="week"><h3>Week 21 — Evaluation and observability</h3><b>Learn:</b> LLM tracing; prompt versioning; dataset management; experiment tracking; model comparison; regression tests; evaluation pipelines; production feedback loops.<br><b>Exercises:</b> Track each request; record token usage and latency; compare two models; build prompt regression tests; track RAG scores.<br><b>Tools:</b> Langfuse, Ragas, OpenTelemetry.</div>
+<div class="week"><h3>Week 22 — Model serving and inference</h3><b>Learn:</b> Open-source LLMs; Hugging Face; Ollama; quantization; GPU vs CPU inference; batch inference; model serving; vLLM; latency and throughput.<br><b>Exercises:</b> Run a small open-source model locally; compare local/API inference; experiment with quantization; measure latency and memory; test batching.<ul class="resources"><li><a href="https://huggingface.co/docs/transformers/index">Hugging Face Transformers</a></li><li><a href="https://docs.vllm.ai/">vLLM documentation</a></li><li><a href="https://ollama.com/">Ollama</a></li></ul></div>
+<div class="week"><h3>Week 23 — Fine-tuning and model adaptation</h3><b>Learn:</b> Prompting vs RAG vs fine-tuning; supervised fine-tuning; LoRA and QLoRA; training/instruction datasets; before/after evaluation; catastrophic forgetting.<br><b>Exercises:</b> Prepare an instruction dataset; explore a LoRA notebook; fine-tune a small open-source model if compute permits; compare and evaluate results. Avoid expensive GPU infrastructure; small models and free notebooks are sufficient for fundamentals.<ul class="resources"><li><a href="https://huggingface.co/learn/nlp-course/chapter7/6">Hugging Face — Fine-tuning</a></li><li><a href="https://github.com/huggingface/peft">Hugging Face PEFT</a></li></ul></div>
+<div class="week"><h3>Week 24 — Production deployment and system design</h3><b>Learn:</b> Docker; cloud deployment; CI/CD; API security; secrets; scaling; DB optimization; caching; async processing; cost optimization; reliability and fallbacks.<br><b>Exercises:</b> Containerize and deploy the RAG app; add CI/CD, structured logs and rate limits; test concurrent requests; document architecture; calculate cost per 1,000 queries.<ul class="resources"><li><a href="https://docs.docker.com/get-started/">Docker documentation</a></li><li><a href="https://fastapi.tiangolo.com/tutorial/">FastAPI documentation</a></li><li><a href="https://fullstackdeeplearning.com/">Full Stack Deep Learning</a></li></ul></div>
+<div class="milestone"><b>Phase 6 milestone:</b> Take an AI application from development to deployment and measure reliability, performance and cost.</div>
+</section>
+
+<section class="panel" id="projects">
+<h2>3. Three portfolio projects</h2>
+<div class="project"><h3>Project 1 — Enterprise RAG platform</h3><p>Multi-user document intelligence with hybrid retrieval, reranking, citations, evaluation and monitoring.</p><b>Demonstrates:</b> Retrieval, embeddings, hybrid search, evaluation and production engineering.</div>
+<div class="project"><h3>Project 2 — AI database agent</h3><p>Natural-language interface to a database with tool calling, LangGraph, SQL validation, restricted permissions and audit logs.</p><b>Demonstrates:</b> Agents, tool calling, orchestration, safety and backend engineering.</div>
+<div class="project"><h3>Project 3 — Industrial intelligence system</h3><p>Ingest industrial sensor data, identify anomalies and predict potential failures, with an LLM providing explanations.</p><b>Demonstrates:</b> ML, anomaly detection, time-series analysis and production integration. This connects AI with industrial data engineering.</div>
+<p><b>Priority:</b> Build these in this order. Three complete, well-documented projects are better than ten unfinished repositories.</p>
+</section>
+
+<section class="panel" id="stack">
+<h2>4. Recommended technology stack</h2>
+<div class="tablewrap"><table><tr><th>Category</th><th>Technology</th></tr>
+<tr><td>Primary language</td><td>Python</td></tr><tr><td>Backend</td><td>FastAPI</td></tr><tr><td>Validation</td><td>Pydantic</td></tr><tr><td>LLM providers</td><td>OpenAI, Anthropic</td></tr><tr><td>ML</td><td>NumPy, Pandas, scikit-learn</td></tr><tr><td>Deep learning</td><td>PyTorch</td></tr><tr><td>Model ecosystem</td><td>Hugging Face</td></tr><tr><td>Orchestration</td><td>LangGraph</td></tr><tr><td>Database</td><td>PostgreSQL</td></tr><tr><td>Vector search</td><td>pgvector</td></tr><tr><td>Cache</td><td>Redis</td></tr><tr><td>Evaluation</td><td>Ragas</td></tr><tr><td>Observability</td><td>Langfuse</td></tr><tr><td>Infrastructure</td><td>Docker, AWS</td></tr><tr><td>Frontend</td><td>Next.js, TypeScript</td></tr></table></div>
+<div class="callout"><b>Important:</b> Learn the underlying concepts before adopting frameworks. Implement basic RAG before framework abstractions; build a simple tool-calling loop before LangGraph. This makes debugging and design decisions much easier.</div>
+</section>
+
+<section class="panel" id="tracker">
+<h2>5. Curriculum progress tracker</h2>
+<p class="muted">Tick off an objective when you can demonstrate it in code or explain it confidently. Your progress is saved in this browser using local storage.</p>
+<div class="progressrow"><b id="progressText">0 of 36 objectives completed</b><b id="progressPct">0%</b></div><div class="progressbar"><div id="progressFill"></div></div>
+<div id="checklist" class="checklist"></div>
+<div class="actions"><button class="btn" id="exportBtn">Export progress JSON</button><button class="btn" id="resetBtn">Reset checklist</button></div>
+<p class="muted" style="font-size:.85rem">Note: browser-local progress is not automatically synced between devices or browsers. Export your progress JSON periodically to keep a backup.</p>
+</section>
+
+<section class="panel" id="career">
+<h2>6. Your 12-month career strategy</h2>
+<div class="tablewrap"><table><tr><th>Period</th><th>Main objective</th></tr><tr><td>Months 1–3</td><td>Learn ML, transformers, LLM fundamentals and basic RAG.</td></tr><tr><td>Months 4–6</td><td>Build production RAG and agent projects.</td></tr><tr><td>Months 7–9</td><td>Deepen system design, AI infrastructure, evaluation and deployment.</td></tr><tr><td>Months 10–12</td><td>Interview preparation, portfolio refinement and job applications.</td></tr></table></div>
+<p>Keep DSA and backend system design running alongside the curriculum. Your backend experience is an advantage, not something to replace.</p>
+<p>Consider Applied AI Engineer, Backend Engineer (AI), and Software Engineer — AI Platform roles. Optimize for engineering opportunities, not only job titles containing “AI”.</p>
+</section>
+
+<section class="panel" id="start">
+<h2>7. Your first assignment</h2>
+<p>Start with Week 1. Implement these five operations in Python <b>without NumPy</b>, then repeat them using NumPy and understand the differences:</p>
+<ol><li>Vector addition.</li><li>Dot product.</li><li>Vector magnitude.</li><li>Cosine similarity.</li><li>Matrix multiplication.</li></ol>
+<div class="callout"><b>The six-month goal:</b> When someone asks you to build an AI application, you should be able to design the architecture, explain the underlying concepts, implement the system, evaluate it and deploy it.</div>
+</section>
+<div class="footer">Applied AI Engineer Roadmap · Self-paced learning document · Keep a copy of this HTML file as your offline backup.</div>
+</main>
+</div>
+</div>
+<script>
+const groups = [
+["Phase 1 — Foundations",["Understand vectors, matrices and dot products","Implement cosine similarity","Understand probability and gradient descent","Implement linear regression","Understand classification and model evaluation","Train a neural network using PyTorch"]],
+["Phase 2 — LLM internals",["Understand tokenization and BPE","Understand embeddings","Understand Q, K and V","Implement scaled dot-product attention","Understand transformer architecture","Build a semantic search engine"]],
+["Phase 3 — LLM engineering",["Build a structured-output API","Implement function calling","Understand RAG architecture","Implement chunking and embeddings","Build basic document chat","Add citations to generated answers"]],
+["Phase 4 — Production RAG",["Implement BM25 and dense retrieval","Build hybrid search","Implement reranking","Create a 50-question evaluation dataset","Measure faithfulness and retrieval quality","Add multi-tenant security and observability"]],
+["Phase 5 — Agents",["Build an agent execution loop from scratch","Implement tool calling","Learn LangGraph state and routing","Implement checkpointing and human approval","Build a database agent","Add SQL safety and agent evaluations"]],
+["Phase 6 — Production AI",["Implement LLM tracing","Compare model cost and latency","Run an open-source model","Experiment with LoRA","Containerize and deploy an AI application","Document production architecture and trade-offs"]]
+];
+const storageKey="applied-ai-roadmap-progress-v1";
+let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||"{}")}catch(e){}
+const root=document.getElementById("checklist");
+groups.forEach((g,gi)=>{
+ const section=document.createElement("div");section.style.marginTop="22px";
+ const title=document.createElement("h3");title.textContent=g[0];section.appendChild(title);
+ g[1].forEach((task,ti)=>{
+  const id=gi+"-"+ti,label=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");
+  input.type="checkbox";input.checked=!!saved[id];input.dataset.id=id;span.textContent=task;
+  input.addEventListener("change",()=>{saved[id]=input.checked;persist();});
+  label.append(input,span);section.appendChild(label);
+ });root.appendChild(section);
+});
+function persist(){localStorage.setItem(storageKey,JSON.stringify(saved));update();}
+function update(){const all=[...document.querySelectorAll('#checklist input')],done=all.filter(x=>x.checked).length,pct=Math.round(done/all.length*100);document.getElementById("progressText").textContent=`${done} of ${all.length} objectives completed`;document.getElementById("progressPct").textContent=pct+"%";document.getElementById("progressFill").style.width=pct+"%";}
+document.getElementById("resetBtn").addEventListener("click",()=>{if(confirm("Reset all curriculum progress on this browser?")){saved={};localStorage.removeItem(storageKey);document.querySelectorAll('#checklist input').forEach(x=>x.checked=false);update();}});
+document.getElementById("exportBtn").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({roadmap:"Applied AI Engineer — 24 weeks",exportedAt:new Date().toISOString(),progress:saved},null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="applied-ai-roadmap-progress.json";a.click();URL.revokeObjectURL(url);});
+update();
+</script>
+</body>
+</html>
